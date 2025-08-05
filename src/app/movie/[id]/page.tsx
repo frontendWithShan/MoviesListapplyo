@@ -1,17 +1,19 @@
-import React from 'react';
 import MovieDetails from '@/components/MovieDetails';
+import type { Metadata } from 'next';
 
-interface PageProps {
-  params: {
-    id: string;
-  };
-}
-
-export default function MovieDetailsPage({ params }: PageProps) {
+export default function MovieDetailsPage({
+  params,
+}: {
+  params: { id: string };
+}) {
   return <MovieDetails id={params.id} />;
 }
 
-export async function generateMetadata({ params }: PageProps) {
+export async function generateMetadata({
+  params,
+}: {
+  params: { id: string };
+}): Promise<Metadata> {
   return {
     title: `Movie Details - ${params.id}`,
     description: 'View detailed information about this movie or TV series',
