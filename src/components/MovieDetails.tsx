@@ -106,7 +106,7 @@ const MovieDetails: React.FC<MovieDetailsProps> = ({ id }) => {
                 </Typography>
                 <Chip 
                   label={movie.Type} 
-                  color={getTypeColor(movie.Type) as any}
+                  color={getTypeColor(movie.Type)}
                   sx={{ textTransform: 'capitalize' }}
                 />
               </Box>

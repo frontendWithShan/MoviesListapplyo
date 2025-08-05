@@ -116,7 +116,7 @@ const MovieCard: React.FC<MovieCardProps> = ({ movie }) => {
               <Chip 
                 label={movie.Type}
                 size="small"
-                color={getTypeColor(movie.Type) as any}
+                color={getTypeColor(movie.Type)}
                 sx={{ 
                   textTransform: 'capitalize',
                   flexShrink: 0
